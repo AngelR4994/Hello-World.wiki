@@ -1,0 +1,2 @@
+Welcome to the Hello-World wiki!
+In this tutorial I've worked with the typical Hello World program. The first step was create the repository, after that I have to create a repository branch to make change without edit the master repository. Once made the changes I did the repository merge to generate the final version with all the changes into master file.
